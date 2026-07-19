@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TheoGuard – Pest & Cleaning Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+            background: #f9fbf7;
+            background-image: url('images/bg-body.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            color: #1e2b2c;
+            line-height: 1.5;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: #1e2b2c;
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+        .btn i {
+            font-size: 1.1rem;
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+        .btn-primary {
+            background: #2a7a3b;
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background: #1e5f2c;
+        }
+        .btn-whatsapp {
+            background: #25d366;
+            color: #fff;
+        }
+        .btn-whatsapp:hover {
+            background: #1da85c;
+        }
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            transition: box-shadow 0.3s ease;
+        }
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: #1e2b2c;
+        }
+        .logo img {
+            height: 45px;
+            width: auto;
+            display: block;
+        }
+        .logo span {
+            color: #2a7a3b;
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: #1e2b2c;
+            transition: color 0.2s;
+            position: relative;
+            cursor: pointer;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #2a7a3b;
+            transition: width 0.3s;
+        }
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #2a7a3b;
+        }
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 4px;
+        }
+        .hamburger span {
+            display: block;
+            width: 26px;
+            height: 2.5px;
+            background: #1e2b2c;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        .page-section {
+            display: none;
+            padding: 100px 0 60px;
+            flex: 1;
+        }
+        .page-section.active {
+            display: block;
+        }
+        .about-hero {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(4px);
+            border-radius: 20px;
+            padding: 50px 40px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .about-hero h1 {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: #1e2b2c;
+        }
+        .about-hero h1 span {
+            color: #2a7a3b;
+        }
+        .about-hero p {
+            max-width: 700px;
+            margin: 16px auto 0;
+            font-size: 1.1rem;
+            color: #3d5556;
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .about-card {
+            background: #fff;
+            padding: 30px 24px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            text-align: center;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            transition: transform 0.3s;
+        }
+        .about-card:hover {
+            transform: translateY(-6px);
+        }
+        .about-card i {
+            font-size: 2.8rem;
+            color: #2a7a3b;
+            margin-bottom: 12px;
+        }
+        .about-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 6px;
+        }
+        .about-card p {
+            color: #4a5f60;
+            font-size: 0.95rem;
+        }
+        .services-group {
+            margin-bottom: 50px;
+        }
+        .services-group:last-child {
+            margin-bottom: 0;
+        }
+        .services-group h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #1e2b2c;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        .services-group h3 i {
+            color: #2a7a3b;
+            margin-right: 10px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 28px;
+        }
+        .service-card {
+            background: #f6f9f5;
+            padding: 32px 20px 28px;
+            border-radius: 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+        }
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(42, 122, 59, 0.2);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
+            background: #ffffff;
+        }
+        .service-card i {
+            font-size: 2.6rem;
+            color: #2a7a3b;
+            margin-bottom: 12px;
+        }
+        .service-card h4 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #1e2b2c;
+            margin-bottom: 4px;
+        }
+        .service-card p {
+            font-size: 0.9rem;
+            color: #4a5f60;
+            margin-top: 4px;
+        }
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(6px);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+            margin-top: 20px;
+        }
+        .contact-info h2 {
+            font-size: 2rem;
+            color: #1e2b2c;
+            margin-bottom: 8px;
+        }
+        .contact-info h2 span {
+            color: #2a7a3b;
+        }
+        .contact-info p {
+            color: #4a5f60;
+            margin-bottom: 24px;
+        }
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 18px;
+            font-size: 1rem;
+        }
+        .contact-detail i {
+            width: 40px;
+            height: 40px;
+            background: #f0f6ee;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2a7a3b;
+            font-size: 1.2rem;
+        }
+        .contact-detail a {
+            color: #1e2b2c;
+            font-weight: 500;
+        }
+        .contact-detail a:hover {
+            color: #2a7a3b;
+        }
+        .contact-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 20px;
+        }
+        .contact-buttons .btn {
+            min-width: 180px;
+            justify-content: center;
+        }
+        .contact-form {
+            background: #f9fbf7;
+            padding: 30px;
+            border-radius: 20px;
+        }
+        .contact-form h3 {
+            font-size: 1.3rem;
+            margin-bottom: 16px;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #dce3da;
+            border-radius: 12px;
+            font-size: 1rem;
+            margin-bottom: 14px;
+            font-family: inherit;
+            background: #fff;
+            transition: border 0.2s;
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #2a7a3b;
+        }
+        .contact-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        .contact-form .btn {
+            width: 100%;
+            justify-content: center;
+        }
+        .footer {
+            background: #141f20;
+            color: rgba(255, 255, 255, 0.7);
+            padding: 36px 0 28px;
+            text-align: center;
+            margin-top: auto;
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+        }
+        .footer .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #fff;
+        }
+        .footer-brand i {
+            color: #8bc34a;
+        }
+        .footer-tagline {
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+        .footer-tagline span {
+            color: #8bc34a;
+            font-weight: 500;
+        }
+        .footer-divider {
+            width: 60px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+        .footer-copy {
+            font-size: 0.8rem;
+            opacity: 0.5;
+        }
+        .section-title {
+            text-align: center;
+            max-width: 640px;
+            margin: 0 auto 40px;
+        }
+        .section-title h2 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            color: #1e2b2c;
+            letter-spacing: -0.5px;
+        }
+        .section-title h2 span {
+            color: #2a7a3b;
+        }
+        .section-title p {
+            color: #4a5f60;
+            font-size: 1.1rem;
+            margin-top: 8px;
+        }
+        .section-badge {
+            display: inline-block;
+            background: rgba(42, 122, 59, 0.12);
+            color: #2a7a3b;
+            font-weight: 600;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 4px 16px;
+            border-radius: 40px;
+            margin-bottom: 12px;
+        }
+        @media (max-width: 992px) {
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+                padding: 30px;
+            }
+            .about-hero {
+                padding: 40px 20px;
+            }
+            .about-hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                background: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(12px);
+                flex-direction: column;
+                padding: 24px 0;
+                gap: 18px;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            }
+            .nav-links.open {
+                display: flex;
+            }
+            .hamburger {
+                display: flex;
+            }
+            .page-section {
+                padding: 90px 0 40px;
+            }
+            .about-hero h1 {
+                font-size: 1.8rem;
+            }
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            .services-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .contact-wrapper {
+                padding: 20px;
+            }
+            .contact-buttons .btn {
+                min-width: 100%;
+            }
+        }
+        @media (max-width: 480px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="TheoGuard Logo" />
+                <span>Guard</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a class="active" data-page="about">About</a></li>
+                <li><a data-page="services">Services</a></li>
+                <li><a data-page="contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ABOUT -->
+    <section class="page-section active" id="page-about">
+        <div class="container">
+            <div class="about-hero">
+                <div class="section-badge" style="background:rgba(42,122,59,0.15); color:#1e5f2c;">
+                    <i class="fas fa-check-circle"></i> Trusted Since 2020
+                </div>
+                <h1>Your <span>Clean</span> &amp; <span>Safe</span> Environment</h1>
+                <p>
+                    TheoGuard provides professional pest control and cleaning services with
+                    eco‑friendly solutions. We are committed to delivering guaranteed results
+                    and ensuring your satisfaction.
+                </p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Eco‑Friendly</h3>
+                    <p>We use safe, biodegradable products that protect your family and the planet.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Fast Response</h3>
+                    <p>We arrive promptly and work efficiently to minimise disruption to your day.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Professional Team</h3>
+                    <p>Our experienced technicians are trained, insured, and background‑checked.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-medal"></i>
+                    <h3>Guaranteed Results</h3>
+                    <p>We stand behind our work with a satisfaction guarantee on every job.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="page-section" id="page-services">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-badge"><i class="fas fa-concierge-bell"></i> What We Offer</span>
+                <h2>Our <span>Services</span></h2>
+                <p>Professional cleaning and pest control solutions tailored to your needs.</p>
+            </div>
+            <!-- Cleaning Services -->
+            <div class="services-group">
+                <h3><i class="fas fa-broom"></i> Cleaning Services</h3>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-couch"></i>
+                        <h4>Sofa Cleaning</h4>
+                        <p>Deep cleaning that revives your furniture and removes allergens.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-house-chimney"></i>
+                        <h4>General House Cleaning</h4>
+                        <p>Thorough domestic cleaning for a fresh, spotless home.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-carpet"></i>
+                        <h4>Carpet Cleaning</h4>
+                        <p>Steam and dry cleaning to extend the life of your carpets.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-hard-hat"></i>
+                        <h4>Post Construction Cleaning</h4>
+                        <p>Detailed cleanup after renovations or new builds.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Pest Control Services -->
+            <div class="services-group">
+                <h3><i class="fas fa-skull-crossbones"></i> Pest Control Services</h3>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-bug"></i>
+                        <h4>Fumigation &amp; Pest Control</h4>
+                        <p>Comprehensive pest elimination for homes and businesses.</p>
+                    </div>
+                    <!-- Add more pest services here if needed -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page-section" id="page-contact">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-badge"><i class="fas fa-phone-alt"></i> Get in Touch</span>
+                <h2>Contact <span>Us</span></h2>
+                <p>We're here to help – reach out anytime.</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Let's <span>Talk</span></h2>
+                    <p>Prefer a quick call or message? Use the buttons below or fill in the form.</p>
+                    <div class="contact-detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:0798398558">079 839 8558</a>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fab fa-whatsapp"></i>
+                        <a href="https://wa.me/254798398558" target="_blank">Chat on WhatsApp</a>
+                    </div>
+                    <!-- Email removed as requested -->
+                    <div class="contact-buttons">
+                        <a href="tel:0798398558" class="btn btn-call" style="background:#1e2b2c; color:#fff;">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                        <a href="https://wa.me/254798398558" target="_blank" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <form id="contactForm" onsubmit="handleForm(event)">
+                        <input type="text" placeholder="Your Name" required />
+                        <input type="tel" placeholder="Phone Number" required />
+                        <textarea placeholder="How can we help you?" required></textarea>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                    <p style="margin-top:12px; font-size:0.85rem; color:#4a5f60;">
+                        <i class="fas fa-clock"></i> We reply within 2 hours
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-brand">
+                <i class="fas fa-shield-alt"></i>
+                Theo<span style="color:#8bc34a;">Guard</span>
+            </div>
+            <div class="footer-tagline">
+                <span>Cleaner</span> · <span>Safer</span> · <span>Healthier</span>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-copy">
+                &copy; 2026 TheoGuard Pest &amp; Cleaning Services. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Page switching
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const pages = {
+            about: document.getElementById('page-about'),
+            services: document.getElementById('page-services'),
+            contact: document.getElementById('page-contact')
+        };
+        function showPage(pageId) {
+            Object.values(pages).forEach(p => p.classList.remove('active'));
+            pages[pageId].classList.add('active');
+            navLinks.forEach(link => {
+                link.classList.toggle('active', link.dataset.page === pageId);
+            });
+            document.getElementById('navLinks').classList.remove('open');
+        }
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const page = link.dataset.page;
+                if (page) showPage(page);
+            });
+        });
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navLinks');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+        });
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.navbar')) navMenu.classList.remove('open');
+        });
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.style.boxShadow = window.scrollY > 20
+                ? '0 4px 30px rgba(0,0,0,0.06)'
+                : 'none';
+        });
+        function handleForm(e) {
+            e.preventDefault();
+            alert('Thank you! We will get back to you shortly.');
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>
