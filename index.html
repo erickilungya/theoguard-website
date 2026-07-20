@@ -4,6 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TheoGuard – Pest & Cleaning Services</title>
+    <!-- Google Fonts for professional typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
     <style>
         /* ---------- RESET & BASE ---------- */
@@ -16,10 +21,10 @@
             scroll-behavior: smooth;
         }
         body {
-            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
-            background: #f4f7f9;
+            font-family: 'Inter', sans-serif;
+            background: #f8faf9;
             color: #1e2b2c;
-            line-height: 1.5;
+            line-height: 1.6;
             display: flex;
             flex-direction: column;
             min-height: 100vh;
@@ -37,31 +42,37 @@
         .btn {
             display: inline-flex;
             align-items: center;
-            gap: 10px;
-            padding: 14px 32px;
+            gap: 12px;
+            padding: 14px 34px;
             border-radius: 50px;
             font-weight: 600;
             font-size: 1rem;
             border: none;
             cursor: pointer;
             transition: all 0.3s ease;
-            background: #1e2b2c;
-            color: #fff;
             box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+            letter-spacing: 0.3px;
         }
         .btn i {
-            font-size: 1.1rem;
+            font-size: 1.2rem;
         }
         .btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
         }
         .btn-primary {
-            background: #2a7a3b;
+            background: #1a3a2b;
             color: #fff;
         }
         .btn-primary:hover {
-            background: #1e5f2c;
+            background: #0f2b1f;
+        }
+        .btn-accent {
+            background: #c9a959;
+            color: #1a3a2b;
+        }
+        .btn-accent:hover {
+            background: #b8973e;
         }
         .btn-whatsapp {
             background: #25d366;
@@ -70,6 +81,16 @@
         .btn-whatsapp:hover {
             background: #1da85c;
         }
+        .btn-outline-light {
+            background: transparent;
+            color: #fff;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+        }
+        .btn-outline-light:hover {
+            background: #fff;
+            color: #1a3a2b;
+            border-color: #fff;
+        }
         /* ---------- HEADER ---------- */
         .navbar {
             position: fixed;
@@ -77,48 +98,50 @@
             left: 0;
             width: 100%;
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.92);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
             transition: box-shadow 0.3s ease;
         }
         .navbar .container {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            height: 72px;
+            height: 80px;
         }
         .logo-wrapper {
             display: flex;
             align-items: center;
-            gap: 16px;
+            gap: 18px;
         }
         .logo {
             display: flex;
             align-items: center;
             gap: 8px;
-            font-size: 1.5rem;
+            font-size: 1.6rem;
             font-weight: 800;
             letter-spacing: -0.5px;
-            color: #1e2b2c;
+            color: #1a3a2b;
+            font-family: 'Playfair Display', serif;
         }
         .logo img {
-            height: 45px;
+            height: 48px;
             width: auto;
             display: block;
+            border-radius: 6px;
         }
         .logo span {
-            color: #2a7a3b;
+            color: #c9a959;
         }
         .mission {
             font-size: 0.85rem;
             color: #4a5f60;
             font-style: italic;
-            border-left: 2px solid #2a7a3b;
-            padding-left: 14px;
+            border-left: 2px solid #c9a959;
+            padding-left: 16px;
             line-height: 1.3;
             max-width: 220px;
-            display: none; /* hidden on small screens */
+            display: none;
         }
         .nav-links {
             display: flex;
@@ -132,16 +155,16 @@
             color: #1e2b2c;
             transition: color 0.2s;
             position: relative;
-            cursor: pointer;
+            padding: 4px 0;
         }
         .nav-links a::after {
             content: '';
             position: absolute;
-            bottom: -4px;
+            bottom: -2px;
             left: 0;
             width: 0;
             height: 2px;
-            background: #2a7a3b;
+            background: #c9a959;
             transition: width 0.3s;
         }
         .nav-links a:hover::after,
@@ -150,7 +173,7 @@
         }
         .nav-links a:hover,
         .nav-links a.active {
-            color: #2a7a3b;
+            color: #1a3a2b;
         }
         .hamburger {
             display: none;
@@ -178,28 +201,32 @@
         .page-section.active {
             display: block;
         }
-        /* ---------- ABOUT PAGE (new theme) ---------- */
+        /* ---------- ABOUT PAGE (premium redesign) ---------- */
         #page-about {
-            background: #eef3f7; /* fallback */
+            background: #f8faf9;
         }
         .about-hero {
             position: relative;
             background-image: url('images/bg-body.jpg');
             background-size: cover;
             background-position: center;
-            border-radius: 24px;
-            padding: 80px 40px;
-            margin-bottom: 50px;
+            border-radius: 28px;
+            padding: 100px 50px;
+            margin-bottom: 60px;
             overflow: hidden;
             color: #fff;
             text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
         }
         .about-hero::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0, 0, 0, 0.55);
-            border-radius: 24px;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(26, 58, 43, 0.85) 0%, rgba(26, 58, 43, 0.65) 100%);
+            border-radius: 28px;
             z-index: 1;
         }
         .about-hero * {
@@ -207,54 +234,95 @@
             z-index: 2;
         }
         .about-hero .section-badge {
-            background: rgba(255, 255, 255, 0.2);
-            color: #fff;
+            background: rgba(201, 169, 89, 0.25);
+            color: #c9a959;
+            font-weight: 600;
+            letter-spacing: 2px;
+            padding: 6px 20px;
+            border-radius: 40px;
+            display: inline-block;
+            margin-bottom: 16px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            backdrop-filter: blur(4px);
         }
         .about-hero h1 {
-            font-size: 2.8rem;
-            font-weight: 800;
-            margin-bottom: 12px;
+            font-family: 'Playfair Display', serif;
+            font-size: 3.6rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            line-height: 1.1;
         }
         .about-hero h1 span {
-            color: #8bc34a;
+            color: #c9a959;
         }
         .about-hero p {
             max-width: 700px;
-            margin: 0 auto;
+            margin: 0 auto 32px;
             font-size: 1.2rem;
-            opacity: 0.9;
+            opacity: 0.92;
+            line-height: 1.7;
+        }
+        .about-hero .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
         }
         .about-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 30px;
-            margin-top: 20px;
+            margin-top: 30px;
         }
         .about-card {
             background: #ffffff;
-            padding: 34px 24px 30px;
+            padding: 40px 28px 34px;
             border-radius: 20px;
             text-align: center;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
-            border: 1px solid rgba(42, 122, 59, 0.08);
-            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(26, 58, 43, 0.06);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .about-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #c9a959, #1a3a2b);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .about-card:hover::before {
+            opacity: 1;
         }
         .about-card:hover {
             transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            box-shadow: 0 20px 48px rgba(0, 0, 0, 0.08);
+            border-color: rgba(201, 169, 89, 0.15);
         }
         .about-card i {
-            font-size: 3rem;
-            color: #2a7a3b;
-            margin-bottom: 14px;
-            background: #eaf3e8;
-            padding: 16px;
+            font-size: 3.2rem;
+            color: #1a3a2b;
+            margin-bottom: 16px;
+            background: #eef3f0;
+            padding: 18px;
             border-radius: 50%;
+            transition: all 0.3s;
+        }
+        .about-card:hover i {
+            background: #c9a959;
+            color: #fff;
         }
         .about-card h3 {
             font-size: 1.3rem;
-            margin-bottom: 6px;
-            color: #1e2b2c;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #1a3a2b;
         }
         .about-card p {
             color: #4a5f60;
@@ -262,21 +330,22 @@
         }
         /* ---------- SERVICES ---------- */
         .services-group {
-            margin-bottom: 50px;
+            margin-bottom: 56px;
         }
         .services-group:last-child {
             margin-bottom: 0;
         }
         .services-group h3 {
-            font-size: 1.8rem;
+            font-size: 2rem;
             font-weight: 700;
-            color: #1e2b2c;
+            color: #1a3a2b;
             text-align: center;
-            margin-bottom: 28px;
+            margin-bottom: 32px;
+            font-family: 'Playfair Display', serif;
         }
         .services-group h3 i {
-            color: #2a7a3b;
-            margin-right: 10px;
+            color: #c9a959;
+            margin-right: 12px;
         }
         .services-grid {
             display: grid;
@@ -285,33 +354,42 @@
         }
         .service-card {
             background: #ffffff;
-            padding: 30px 20px 26px;
+            padding: 32px 20px 28px;
             border-radius: 20px;
             text-align: center;
             transition: all 0.3s ease;
             border: 1px solid rgba(0, 0, 0, 0.04);
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+            position: relative;
         }
         .service-card:hover {
             transform: translateY(-6px);
-            border-color: rgba(42, 122, 59, 0.2);
+            border-color: rgba(201, 169, 89, 0.3);
             box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
         }
         .service-card i {
-            font-size: 2.6rem;
-            color: #2a7a3b;
-            margin-bottom: 12px;
+            font-size: 2.8rem;
+            color: #1a3a2b;
+            margin-bottom: 14px;
+            background: #f0f5f2;
+            padding: 16px;
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+        .service-card:hover i {
+            background: #c9a959;
+            color: #fff;
         }
         .service-card h4 {
-            font-size: 1.05rem;
+            font-size: 1.1rem;
             font-weight: 700;
-            color: #1e2b2c;
-            margin-bottom: 4px;
+            color: #1a3a2b;
+            margin-bottom: 6px;
         }
         .service-card p {
             font-size: 0.9rem;
             color: #4a5f60;
-            margin-top: 4px;
+            line-height: 1.5;
         }
         /* ---------- CONTACT ---------- */
         .contact-wrapper {
@@ -319,97 +397,111 @@
             grid-template-columns: 1fr 1fr;
             gap: 50px;
             background: #ffffff;
-            padding: 40px;
-            border-radius: 24px;
+            padding: 48px;
+            border-radius: 28px;
             box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
             margin-top: 20px;
+            border: 1px solid rgba(0, 0, 0, 0.04);
         }
         .contact-info h2 {
-            font-size: 2rem;
-            color: #1e2b2c;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #1a3a2b;
             margin-bottom: 8px;
+            font-family: 'Playfair Display', serif;
         }
         .contact-info h2 span {
-            color: #2a7a3b;
+            color: #c9a959;
         }
         .contact-info p {
             color: #4a5f60;
-            margin-bottom: 24px;
+            margin-bottom: 28px;
+            font-size: 1rem;
         }
         .contact-detail {
             display: flex;
             align-items: center;
             gap: 14px;
-            margin-bottom: 18px;
+            margin-bottom: 20px;
             font-size: 1rem;
         }
         .contact-detail i {
-            width: 40px;
-            height: 40px;
-            background: #f0f6ee;
+            width: 44px;
+            height: 44px;
+            background: #eef3f0;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #2a7a3b;
+            color: #1a3a2b;
             font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+        .contact-detail:hover i {
+            background: #c9a959;
+            color: #fff;
         }
         .contact-detail a {
             color: #1e2b2c;
             font-weight: 500;
         }
         .contact-detail a:hover {
-            color: #2a7a3b;
+            color: #1a3a2b;
         }
         .contact-buttons {
             display: flex;
             flex-wrap: wrap;
             gap: 16px;
-            margin-top: 20px;
+            margin-top: 24px;
         }
         .contact-buttons .btn {
             min-width: 180px;
             justify-content: center;
         }
         .contact-form {
-            background: #f9fbf7;
-            padding: 30px;
+            background: #f8faf9;
+            padding: 34px;
             border-radius: 20px;
         }
         .contact-form h3 {
-            font-size: 1.3rem;
-            margin-bottom: 16px;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #1a3a2b;
         }
         .contact-form input,
         .contact-form textarea {
             width: 100%;
-            padding: 12px 16px;
+            padding: 14px 18px;
             border: 1px solid #dce3da;
             border-radius: 12px;
             font-size: 1rem;
-            margin-bottom: 14px;
+            margin-bottom: 16px;
             font-family: inherit;
             background: #fff;
-            transition: border 0.2s;
+            transition: border 0.2s, box-shadow 0.2s;
         }
         .contact-form input:focus,
         .contact-form textarea:focus {
             outline: none;
-            border-color: #2a7a3b;
+            border-color: #c9a959;
+            box-shadow: 0 0 0 4px rgba(201, 169, 89, 0.15);
         }
         .contact-form textarea {
-            min-height: 120px;
+            min-height: 130px;
             resize: vertical;
         }
         .contact-form .btn {
             width: 100%;
             justify-content: center;
+            font-size: 1.05rem;
+            padding: 16px;
         }
         /* ---------- FOOTER ---------- */
         .footer {
-            background: #141f20;
+            background: #141f1a;
             color: rgba(255, 255, 255, 0.7);
-            padding: 36px 0 28px;
+            padding: 44px 0 32px;
             text-align: center;
             margin-top: auto;
             border-top: 1px solid rgba(255, 255, 255, 0.04);
@@ -418,31 +510,32 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 12px;
+            gap: 14px;
         }
         .footer-brand {
             display: flex;
             align-items: center;
-            gap: 8px;
-            font-size: 1.3rem;
+            gap: 10px;
+            font-size: 1.5rem;
             font-weight: 700;
             color: #fff;
+            font-family: 'Playfair Display', serif;
         }
         .footer-brand i {
-            color: #8bc34a;
+            color: #c9a959;
         }
         .footer-tagline {
             font-size: 0.95rem;
             letter-spacing: 0.5px;
         }
         .footer-tagline span {
-            color: #8bc34a;
+            color: #c9a959;
             font-weight: 500;
         }
         .footer-divider {
             width: 60px;
             height: 2px;
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.08);
             border-radius: 4px;
         }
         .footer-copy {
@@ -453,16 +546,17 @@
         .section-title {
             text-align: center;
             max-width: 640px;
-            margin: 0 auto 40px;
+            margin: 0 auto 48px;
         }
         .section-title h2 {
-            font-size: 2.4rem;
+            font-size: 2.6rem;
             font-weight: 700;
-            color: #1e2b2c;
+            color: #1a3a2b;
             letter-spacing: -0.5px;
+            font-family: 'Playfair Display', serif;
         }
         .section-title h2 span {
-            color: #2a7a3b;
+            color: #c9a959;
         }
         .section-title p {
             color: #4a5f60;
@@ -471,13 +565,13 @@
         }
         .section-badge {
             display: inline-block;
-            background: rgba(42, 122, 59, 0.12);
-            color: #2a7a3b;
+            background: rgba(201, 169, 89, 0.12);
+            color: #c9a959;
             font-weight: 600;
             font-size: 0.8rem;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            padding: 4px 16px;
+            letter-spacing: 1.5px;
+            padding: 4px 18px;
             border-radius: 40px;
             margin-bottom: 12px;
         }
@@ -488,25 +582,25 @@
                 padding: 30px;
             }
             .about-hero {
-                padding: 60px 20px;
+                padding: 60px 28px;
             }
             .about-hero h1 {
-                font-size: 2.2rem;
+                font-size: 2.8rem;
             }
             .mission {
-                display: none; /* hide mission on smaller screens */
+                display: none;
             }
         }
         @media (min-width: 769px) {
             .mission {
-                display: block; /* show mission on larger screens */
+                display: block;
             }
         }
         @media (max-width: 768px) {
             .nav-links {
                 display: none;
                 position: absolute;
-                top: 72px;
+                top: 80px;
                 left: 0;
                 width: 100%;
                 background: rgba(255, 255, 255, 0.98);
@@ -515,6 +609,7 @@
                 padding: 24px 0;
                 gap: 18px;
                 border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+                text-align: center;
             }
             .nav-links.open {
                 display: flex;
@@ -526,7 +621,7 @@
                 padding: 90px 0 40px;
             }
             .about-hero h1 {
-                font-size: 1.8rem;
+                font-size: 2.2rem;
             }
             .section-title h2 {
                 font-size: 2rem;
@@ -540,6 +635,10 @@
             .contact-buttons .btn {
                 min-width: 100%;
             }
+            .about-hero .btn-group .btn {
+                width: 100%;
+                justify-content: center;
+            }
         }
         @media (max-width: 480px) {
             .services-grid {
@@ -548,12 +647,27 @@
             .about-grid {
                 grid-template-columns: 1fr;
             }
+            .about-hero {
+                padding: 40px 16px;
+            }
+            .about-hero h1 {
+                font-size: 1.8rem;
+            }
+            .about-hero p {
+                font-size: 1rem;
+            }
+            .logo img {
+                height: 38px;
+            }
+            .logo {
+                font-size: 1.2rem;
+            }
         }
     </style>
 </head>
 <body>
 
-    <!-- HEADER -->
+    <!-- ===== HEADER ===== -->
     <nav class="navbar" id="navbar">
         <div class="container">
             <div class="logo-wrapper">
@@ -574,12 +688,12 @@
         </div>
     </nav>
 
-    <!-- ===== ABOUT PAGE (new theme) ===== -->
+    <!-- ===== ABOUT PAGE ===== -->
     <section class="page-section active" id="page-about">
         <div class="container">
             <div class="about-hero">
-                <div class="section-badge" style="background:rgba(255,255,255,0.2); color:#fff;">
-                    <i class="fas fa-check-circle"></i> Trusted Since 2020
+                <div class="section-badge">
+                    <i class="fas fa-check-circle" style="margin-right:6px;"></i> Trusted Since 2020
                 </div>
                 <h1>Your <span>Clean</span> &amp; <span>Safe</span> Environment</h1>
                 <p>
@@ -587,6 +701,14 @@
                     eco‑friendly solutions. We are committed to delivering guaranteed results
                     and ensuring your satisfaction.
                 </p>
+                <div class="btn-group">
+                    <a href="https://wa.me/254798398558" target="_blank" class="btn btn-whatsapp">
+                        <i class="fas fa-comment-dollar"></i> Get a Quote
+                    </a>
+                    <a href="#page-services" class="btn btn-outline-light" onclick="showPage('services')">
+                        <i class="fas fa-arrow-right"></i> Our Services
+                    </a>
+                </div>
             </div>
             <div class="about-grid">
                 <div class="about-card">
@@ -649,7 +771,7 @@
                 </div>
             </div>
 
-            <!-- Pest Control Services (expanded) -->
+            <!-- Pest Control Services -->
             <div class="services-group">
                 <h3><i class="fas fa-skull-crossbones"></i> Pest Control Services</h3>
                 <div class="services-grid">
@@ -714,7 +836,7 @@
                         <a href="https://wa.me/254798398558" target="_blank">Chat on WhatsApp</a>
                     </div>
                     <div class="contact-buttons">
-                        <a href="tel:0798398558" class="btn btn-call" style="background:#1e2b2c; color:#fff;">
+                        <a href="tel:0798398558" class="btn btn-primary">
                             <i class="fas fa-phone-alt"></i> Call Now
                         </a>
                         <a href="https://wa.me/254798398558" target="_blank" class="btn btn-whatsapp">
@@ -732,7 +854,7 @@
                             <i class="fas fa-paper-plane"></i> Send Message
                         </button>
                     </form>
-                    <p style="margin-top:12px; font-size:0.85rem; color:#4a5f60;">
+                    <p style="margin-top:14px; font-size:0.85rem; color:#4a5f60;">
                         <i class="fas fa-clock"></i> We reply within 2 hours
                     </p>
                 </div>
@@ -745,7 +867,7 @@
         <div class="container">
             <div class="footer-brand">
                 <i class="fas fa-shield-alt"></i>
-                Theo<span style="color:#8bc34a;">Guard</span>
+                Theo<span style="color:#c9a959;">Guard</span>
             </div>
             <div class="footer-tagline">
                 <span>Cleaner</span> · <span>Safer</span> · <span>Healthier</span>
@@ -759,13 +881,13 @@
 
     <!-- ===== JAVASCRIPT ===== -->
     <script>
-        // Page switching
         const navLinks = document.querySelectorAll('.nav-links a');
         const pages = {
             about: document.getElementById('page-about'),
             services: document.getElementById('page-services'),
             contact: document.getElementById('page-contact')
         };
+
         function showPage(pageId) {
             Object.values(pages).forEach(p => p.classList.remove('active'));
             pages[pageId].classList.add('active');
@@ -774,6 +896,7 @@
             });
             document.getElementById('navLinks').classList.remove('open');
         }
+
         navLinks.forEach(link => {
             link.addEventListener('click', (e) => {
                 e.preventDefault();
@@ -781,6 +904,7 @@
                 if (page) showPage(page);
             });
         });
+
         const hamburger = document.getElementById('hamburger');
         const navMenu = document.getElementById('navLinks');
         hamburger.addEventListener('click', () => {
@@ -789,12 +913,14 @@
         document.addEventListener('click', (e) => {
             if (!e.target.closest('.navbar')) navMenu.classList.remove('open');
         });
+
         const navbar = document.getElementById('navbar');
         window.addEventListener('scroll', () => {
             navbar.style.boxShadow = window.scrollY > 20
                 ? '0 4px 30px rgba(0,0,0,0.06)'
                 : 'none';
         });
+
         function handleForm(e) {
             e.preventDefault();
             alert('Thank you! We will get back to you shortly.');
