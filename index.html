@@ -119,21 +119,12 @@
         .logo {
             display: flex;
             align-items: center;
-            gap: 8px;
-            font-size: 1.6rem;
-            font-weight: 800;
-            letter-spacing: -0.5px;
-            color: #1a3a2b;
-            font-family: 'Playfair Display', serif;
         }
         .logo img {
-            height: 48px;
+            height: 70px; /* increased from 48px */
             width: auto;
             display: block;
             border-radius: 6px;
-        }
-        .logo span {
-            color: #c9a959;
         }
         .mission {
             font-size: 0.85rem;
@@ -205,12 +196,11 @@
             display: block;
         }
 
-        /* ---------- HOMEPAGE (ABOUT) – FULL REVAMP ---------- */
+        /* ---------- HOMEPAGE (ABOUT) ---------- */
         #page-about {
             background: #f8faf9;
         }
 
-        /* Hero – full viewport height */
         .hero {
             position: relative;
             min-height: 100vh;
@@ -282,7 +272,6 @@
             justify-content: center;
         }
 
-        /* Stats bar */
         .stats-bar {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -312,7 +301,6 @@
             margin-top: 4px;
         }
 
-        /* About cards (modern) */
         .about-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -385,7 +373,7 @@
             font-size: 0.95rem;
         }
 
-        /* ---------- SERVICES (refined) ---------- */
+        /* ---------- SERVICES ---------- */
         .services-group {
             margin-bottom: 56px;
         }
@@ -448,7 +436,7 @@
             line-height: 1.5;
         }
 
-        /* ---------- CONTACT (refined) ---------- */
+        /* ---------- CONTACT ---------- */
         .contact-wrapper {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -706,6 +694,9 @@
             .hero .btn-group .btn {
                 min-width: 100%;
             }
+            .logo img {
+                height: 50px; /* slightly smaller on mobile but still bigger than before */
+            }
         }
         @media (max-width: 480px) {
             .services-grid {
@@ -722,10 +713,7 @@
                 font-size: 2rem;
             }
             .logo img {
-                height: 38px;
-            }
-            .logo {
-                font-size: 1.2rem;
+                height: 45px;
             }
         }
     </style>
@@ -738,7 +726,6 @@
             <div class="logo-wrapper">
                 <a href="#" class="logo">
                     <img src="images/logo.jpeg" alt="TheoGuard Logo" />
-                    <span>Guard</span>
                 </a>
                 <span class="mission">&#8220;Your trusted partner for a cleaner, safer environment.&#8221;</span>
             </div>
@@ -753,9 +740,8 @@
         </div>
     </nav>
 
-    <!-- ===== HOMEPAGE (ABOUT) – REVAMPED ===== -->
+    <!-- ===== HOMEPAGE (ABOUT) ===== -->
     <section class="page-section active" id="page-about">
-        <!-- Hero Section -->
         <div class="hero">
             <div class="container">
                 <div class="badge"><i class="fas fa-check-circle" style="margin-right:6px;"></i> Trusted Since 2020</div>
@@ -776,7 +762,6 @@
             </div>
         </div>
 
-        <!-- Stats Bar -->
         <div class="container">
             <div class="stats-bar">
                 <div class="stat-item">
@@ -798,7 +783,6 @@
             </div>
         </div>
 
-        <!-- Why Choose Us (about cards) -->
         <div class="container">
             <div class="section-title">
                 <span class="section-badge">Why Choose Us</span>
