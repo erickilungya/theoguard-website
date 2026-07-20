@@ -4,11 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TheoGuard – Pest & Cleaning Services</title>
-    <!-- Google Fonts for professional typography -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
-    <!-- Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
     <style>
         /* ---------- RESET & BASE ---------- */
@@ -38,6 +38,7 @@
             margin: 0 auto;
             padding: 0 24px;
         }
+
         /* ---------- BUTTONS ---------- */
         .btn {
             display: inline-flex;
@@ -50,15 +51,15 @@
             border: none;
             cursor: pointer;
             transition: all 0.3s ease;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
             letter-spacing: 0.3px;
         }
         .btn i {
             font-size: 1.2rem;
         }
         .btn:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
         }
         .btn-primary {
             background: #1a3a2b;
@@ -84,13 +85,14 @@
         .btn-outline-light {
             background: transparent;
             color: #fff;
-            border: 2px solid rgba(255, 255, 255, 0.6);
+            border: 2px solid rgba(255, 255, 255, 0.5);
         }
         .btn-outline-light:hover {
             background: #fff;
             color: #1a3a2b;
             border-color: #fff;
         }
+
         /* ---------- HEADER ---------- */
         .navbar {
             position: fixed;
@@ -98,7 +100,7 @@
             left: 0;
             width: 100%;
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.94);
+            background: rgba(255, 255, 255, 0.92);
             backdrop-filter: blur(16px);
             border-bottom: 1px solid rgba(0, 0, 0, 0.04);
             transition: box-shadow 0.3s ease;
@@ -192,6 +194,7 @@
             border-radius: 4px;
             transition: all 0.3s;
         }
+
         /* ---------- PAGE SECTIONS ---------- */
         .page-section {
             display: none;
@@ -201,79 +204,120 @@
         .page-section.active {
             display: block;
         }
-        /* ---------- ABOUT PAGE (premium redesign) ---------- */
+
+        /* ---------- HOMEPAGE (ABOUT) – FULL REVAMP ---------- */
         #page-about {
             background: #f8faf9;
         }
-        .about-hero {
+
+        /* Hero – full viewport height */
+        .hero {
             position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             background-image: url('images/bg-body.jpg');
             background-size: cover;
             background-position: center;
-            border-radius: 28px;
-            padding: 100px 50px;
+            border-radius: 0;
             margin-bottom: 60px;
             overflow: hidden;
-            color: #fff;
-            text-align: center;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+            padding: 120px 0 80px;
         }
-        .about-hero::before {
+        .hero::before {
             content: '';
             position: absolute;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
-            background: linear-gradient(135deg, rgba(26, 58, 43, 0.85) 0%, rgba(26, 58, 43, 0.65) 100%);
-            border-radius: 28px;
+            background: linear-gradient(135deg, rgba(26, 58, 43, 0.88) 0%, rgba(26, 58, 43, 0.6) 100%);
             z-index: 1;
         }
-        .about-hero * {
+        .hero .container {
             position: relative;
             z-index: 2;
+            text-align: center;
+            color: #fff;
+            max-width: 900px;
         }
-        .about-hero .section-badge {
-            background: rgba(201, 169, 89, 0.25);
+        .hero .badge {
+            display: inline-block;
+            background: rgba(201, 169, 89, 0.2);
             color: #c9a959;
             font-weight: 600;
+            font-size: 0.8rem;
             letter-spacing: 2px;
             padding: 6px 20px;
             border-radius: 40px;
-            display: inline-block;
-            margin-bottom: 16px;
-            font-size: 0.8rem;
-            text-transform: uppercase;
+            margin-bottom: 20px;
             backdrop-filter: blur(4px);
         }
-        .about-hero h1 {
+        .hero h1 {
             font-family: 'Playfair Display', serif;
-            font-size: 3.6rem;
+            font-size: 4.2rem;
             font-weight: 700;
-            margin-bottom: 16px;
             line-height: 1.1;
+            margin-bottom: 16px;
         }
-        .about-hero h1 span {
+        .hero h1 span {
             color: #c9a959;
         }
-        .about-hero p {
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.9;
             max-width: 700px;
             margin: 0 auto 32px;
-            font-size: 1.2rem;
-            opacity: 0.92;
             line-height: 1.7;
         }
-        .about-hero .btn-group {
+        .hero .btn-group {
             display: flex;
             flex-wrap: wrap;
             gap: 16px;
             justify-content: center;
         }
+        .hero .btn-group .btn {
+            min-width: 200px;
+            justify-content: center;
+        }
+
+        /* Stats bar */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px 30px;
+            margin-top: -40px;
+            margin-bottom: 60px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            position: relative;
+            z-index: 3;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-item .number {
+            font-size: 2.6rem;
+            font-weight: 700;
+            color: #1a3a2b;
+            font-family: 'Playfair Display', serif;
+        }
+        .stat-item .label {
+            font-size: 0.9rem;
+            color: #4a5f60;
+            margin-top: 4px;
+        }
+
+        /* About cards (modern) */
         .about-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 30px;
-            margin-top: 30px;
+            margin-top: 20px;
         }
         .about-card {
             background: #ffffff;
@@ -285,7 +329,19 @@
             transition: all 0.4s ease;
             position: relative;
             overflow: hidden;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.6s ease forwards;
         }
+        .about-card:nth-child(1) { animation-delay: 0.1s; }
+        .about-card:nth-child(2) { animation-delay: 0.2s; }
+        .about-card:nth-child(3) { animation-delay: 0.3s; }
+        .about-card:nth-child(4) { animation-delay: 0.4s; }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
         .about-card::before {
             content: '';
             position: absolute;
@@ -328,7 +384,8 @@
             color: #4a5f60;
             font-size: 0.95rem;
         }
-        /* ---------- SERVICES ---------- */
+
+        /* ---------- SERVICES (refined) ---------- */
         .services-group {
             margin-bottom: 56px;
         }
@@ -360,7 +417,6 @@
             transition: all 0.3s ease;
             border: 1px solid rgba(0, 0, 0, 0.04);
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
-            position: relative;
         }
         .service-card:hover {
             transform: translateY(-6px);
@@ -391,7 +447,8 @@
             color: #4a5f60;
             line-height: 1.5;
         }
-        /* ---------- CONTACT ---------- */
+
+        /* ---------- CONTACT (refined) ---------- */
         .contact-wrapper {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -497,6 +554,7 @@
             font-size: 1.05rem;
             padding: 16px;
         }
+
         /* ---------- FOOTER ---------- */
         .footer {
             background: #141f1a;
@@ -542,6 +600,7 @@
             font-size: 0.8rem;
             opacity: 0.5;
         }
+
         /* ---------- SECTION TITLES ---------- */
         .section-title {
             text-align: center;
@@ -575,17 +634,15 @@
             border-radius: 40px;
             margin-bottom: 12px;
         }
+
         /* ---------- RESPONSIVE ---------- */
         @media (max-width: 992px) {
             .contact-wrapper {
                 grid-template-columns: 1fr;
                 padding: 30px;
             }
-            .about-hero {
-                padding: 60px 28px;
-            }
-            .about-hero h1 {
-                font-size: 2.8rem;
+            .hero h1 {
+                font-size: 3.2rem;
             }
             .mission {
                 display: none;
@@ -620,8 +677,19 @@
             .page-section {
                 padding: 90px 0 40px;
             }
-            .about-hero h1 {
-                font-size: 2.2rem;
+            .hero h1 {
+                font-size: 2.6rem;
+            }
+            .hero p {
+                font-size: 1.1rem;
+            }
+            .stats-bar {
+                grid-template-columns: 1fr 1fr;
+                padding: 30px 20px;
+                margin-top: -20px;
+            }
+            .stat-item .number {
+                font-size: 2rem;
             }
             .section-title h2 {
                 font-size: 2rem;
@@ -635,9 +703,8 @@
             .contact-buttons .btn {
                 min-width: 100%;
             }
-            .about-hero .btn-group .btn {
-                width: 100%;
-                justify-content: center;
+            .hero .btn-group .btn {
+                min-width: 100%;
             }
         }
         @media (max-width: 480px) {
@@ -647,14 +714,12 @@
             .about-grid {
                 grid-template-columns: 1fr;
             }
-            .about-hero {
-                padding: 40px 16px;
+            .stats-bar {
+                grid-template-columns: 1fr;
+                gap: 16px;
             }
-            .about-hero h1 {
-                font-size: 1.8rem;
-            }
-            .about-hero p {
-                font-size: 1rem;
+            .hero h1 {
+                font-size: 2rem;
             }
             .logo img {
                 height: 38px;
@@ -688,13 +753,12 @@
         </div>
     </nav>
 
-    <!-- ===== ABOUT PAGE ===== -->
+    <!-- ===== HOMEPAGE (ABOUT) – REVAMPED ===== -->
     <section class="page-section active" id="page-about">
-        <div class="container">
-            <div class="about-hero">
-                <div class="section-badge">
-                    <i class="fas fa-check-circle" style="margin-right:6px;"></i> Trusted Since 2020
-                </div>
+        <!-- Hero Section -->
+        <div class="hero">
+            <div class="container">
+                <div class="badge"><i class="fas fa-check-circle" style="margin-right:6px;"></i> Trusted Since 2020</div>
                 <h1>Your <span>Clean</span> &amp; <span>Safe</span> Environment</h1>
                 <p>
                     TheoGuard provides professional pest control and cleaning services with
@@ -709,6 +773,37 @@
                         <i class="fas fa-arrow-right"></i> Our Services
                     </a>
                 </div>
+            </div>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="container">
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <div class="number">500+</div>
+                    <div class="label">Happy Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="number">98%</div>
+                    <div class="label">Satisfaction Rate</div>
+                </div>
+                <div class="stat-item">
+                    <div class="number">4.9</div>
+                    <div class="label">Average Rating</div>
+                </div>
+                <div class="stat-item">
+                    <div class="number">24/7</div>
+                    <div class="label">Support Available</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose Us (about cards) -->
+        <div class="container">
+            <div class="section-title">
+                <span class="section-badge">Why Choose Us</span>
+                <h2>Our <span>Values</span></h2>
+                <p>We combine expertise with care to deliver the best service possible.</p>
             </div>
             <div class="about-grid">
                 <div class="about-card">
@@ -744,7 +839,6 @@
                 <p>Professional cleaning and pest control solutions tailored to your needs.</p>
             </div>
 
-            <!-- Cleaning Services -->
             <div class="services-group">
                 <h3><i class="fas fa-broom"></i> Cleaning Services</h3>
                 <div class="services-grid">
@@ -771,7 +865,6 @@
                 </div>
             </div>
 
-            <!-- Pest Control Services -->
             <div class="services-group">
                 <h3><i class="fas fa-skull-crossbones"></i> Pest Control Services</h3>
                 <div class="services-grid">
