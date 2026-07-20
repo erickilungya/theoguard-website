@@ -109,7 +109,7 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            height: 80px;
+            height: 90px; /* increased to accommodate larger logo */
         }
         .logo-wrapper {
             display: flex;
@@ -121,7 +121,7 @@
             align-items: center;
         }
         .logo img {
-            height: 70px; /* increased from 48px */
+            height: 90px; /* increased from 70px */
             width: auto;
             display: block;
             border-radius: 6px;
@@ -189,7 +189,7 @@
         /* ---------- PAGE SECTIONS ---------- */
         .page-section {
             display: none;
-            padding: 100px 0 60px;
+            padding: 110px 0 60px; /* adjusted for taller header */
             flex: 1;
         }
         .page-section.active {
@@ -542,6 +542,15 @@
             font-size: 1.05rem;
             padding: 16px;
         }
+        .contact-form .response-time {
+            margin-top: 14px;
+            font-size: 0.9rem;
+            color: #4a5f60;
+        }
+        .contact-form .response-time i {
+            color: #c9a959;
+            margin-right: 6px;
+        }
 
         /* ---------- FOOTER ---------- */
         .footer {
@@ -645,7 +654,7 @@
             .nav-links {
                 display: none;
                 position: absolute;
-                top: 80px;
+                top: 80px; /* adjust if header height changes */
                 left: 0;
                 width: 100%;
                 background: rgba(255, 255, 255, 0.98);
@@ -663,7 +672,7 @@
                 display: flex;
             }
             .page-section {
-                padding: 90px 0 40px;
+                padding: 100px 0 40px;
             }
             .hero h1 {
                 font-size: 2.6rem;
@@ -695,7 +704,7 @@
                 min-width: 100%;
             }
             .logo img {
-                height: 50px; /* slightly smaller on mobile but still bigger than before */
+                height: 60px; /* larger on mobile too */
             }
         }
         @media (max-width: 480px) {
@@ -713,7 +722,7 @@
                 font-size: 2rem;
             }
             .logo img {
-                height: 45px;
+                height: 50px;
             }
         }
     </style>
@@ -931,8 +940,8 @@
                             <i class="fas fa-paper-plane"></i> Send Message
                         </button>
                     </form>
-                    <p style="margin-top:14px; font-size:0.85rem; color:#4a5f60;">
-                        <i class="fas fa-clock"></i> We reply within 2 hours
+                    <p class="response-time">
+                        <i class="fas fa-clock"></i> We'll respond immediately
                     </p>
                 </div>
             </div>
