@@ -109,7 +109,7 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            height: 90px; /* increased to accommodate larger logo */
+            height: 90px;
         }
         .logo-wrapper {
             display: flex;
@@ -119,12 +119,22 @@
         .logo {
             display: flex;
             align-items: center;
+            gap: 8px; /* added spacing between image and text */
         }
         .logo img {
-            height: 90px; /* increased from 70px */
+            height: 90px;
             width: auto;
             display: block;
             border-radius: 6px;
+        }
+        /* --- Smaller "Guard" text beside logo --- */
+        .logo .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem; /* Smaller than before (was 1.5rem+) */
+            font-weight: 700;
+            color: #1a3a2b;
+            letter-spacing: 0.5px;
+            line-height: 1;
         }
         .mission {
             font-size: 0.85rem;
@@ -189,7 +199,7 @@
         /* ---------- PAGE SECTIONS ---------- */
         .page-section {
             display: none;
-            padding: 110px 0 60px; /* adjusted for taller header */
+            padding: 110px 0 60px;
             flex: 1;
         }
         .page-section.active {
@@ -654,7 +664,7 @@
             .nav-links {
                 display: none;
                 position: absolute;
-                top: 80px; /* adjust if header height changes */
+                top: 80px;
                 left: 0;
                 width: 100%;
                 background: rgba(255, 255, 255, 0.98);
@@ -704,7 +714,10 @@
                 min-width: 100%;
             }
             .logo img {
-                height: 60px; /* larger on mobile too */
+                height: 60px;
+            }
+            .logo .logo-text {
+                font-size: 1.1rem; /* Even smaller on mobile */
             }
         }
         @media (max-width: 480px) {
@@ -724,6 +737,9 @@
             .logo img {
                 height: 50px;
             }
+            .logo .logo-text {
+                font-size: 1rem;
+            }
         }
     </style>
 </head>
@@ -735,6 +751,7 @@
             <div class="logo-wrapper">
                 <a href="#" class="logo">
                     <img src="images/logo.jpeg" alt="TheoGuard Logo" />
+                    <span class="logo-text">Guard</span> <!-- Added smaller "Guard" text -->
                 </a>
                 <span class="mission">&#8220;Your trusted partner for a cleaner, safer environment.&#8221;</span>
             </div>
