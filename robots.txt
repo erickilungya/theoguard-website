@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://erickilungya.github.io/theoguard-website/sitemap.xml
