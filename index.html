@@ -7,7 +7,7 @@
 
     <!-- ===== SEO ===== -->
     <title>Riteguard Cleaners &amp; Pest Control Services in Nairobi | Professional Cleaning &amp; Fumigation</title>
-    <meta name="description" content="Riteguard Cleaners and Pest Control Services offers professional cleaning, fumigation, rodent control, termite treatment, bed bug removal and more in Nairobi. Eco-friendly products, licensed technicians, same-day response. Call 011 350 3977." />
+    <meta name="description" content="Riteguard Cleaners and Pest Control Services offers professional cleaning, fumigation, rodent control, termite treatment, bed bug removal and more in Nairobi and surrounding areas. Eco-friendly products, licensed technicians, same-day response. Call 011 350 3977." />
     <meta name="keywords" content="pest control Nairobi, cleaning services Nairobi, fumigation Nairobi, rodent control, termite treatment, bed bug removal, sofa cleaning, carpet cleaning, post construction cleaning, Riteguard" />
     <meta name="author" content="Riteguard Cleaners and Pest Control Services" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -21,7 +21,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Riteguard Cleaners and Pest Control Services" />
     <meta property="og:title" content="Riteguard Cleaners &amp; Pest Control Services in Nairobi" />
-    <meta property="og:description" content="Professional cleaning, pest control & fumigation in Nairobi. Eco-friendly products, licensed technicians, same-day response. Call 011 350 3977." />
+    <meta property="og:description" content="Professional cleaning, pest control & fumigation in Nairobi and surrounding areas. Eco-friendly products, licensed technicians, same-day response. Call 011 350 3977." />
     <meta property="og:url" content="https://erickilungya.github.io/theoguard-website/" />
     <meta property="og:image" content="https://erickilungya.github.io/theoguard-website/images/logo.jpeg" />
     <meta property="og:locale" content="en_KE" />
@@ -29,7 +29,7 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Riteguard Cleaners &amp; Pest Control Services in Nairobi" />
-    <meta name="twitter:description" content="Professional cleaning, pest control & fumigation in Nairobi. Call 011 350 3977." />
+    <meta name="twitter:description" content="Professional cleaning, pest control & fumigation in Nairobi and surrounding areas. Call 011 350 3977." />
     <meta name="twitter:image" content="https://erickilungya.github.io/theoguard-website/images/logo.jpeg" />
 
     <!-- Favicon -->
@@ -49,7 +49,7 @@
       "@id": "https://erickilungya.github.io/theoguard-website/#business",
       "name": "Riteguard Cleaners and Pest Control Services",
       "alternateName": "Riteguard",
-      "description": "Professional cleaning, pest control, and fumigation services in Nairobi, Kenya. Eco-friendly products, licensed technicians, same-day response.",
+      "description": "Professional cleaning, pest control, and fumigation services in Nairobi and surrounding areas, Kenya. Eco-friendly products, licensed technicians, same-day response.",
       "url": "https://erickilungya.github.io/theoguard-website/",
       "telephone": "+254113503977",
       "image": "https://erickilungya.github.io/theoguard-website/images/logo.jpeg",
@@ -434,13 +434,22 @@
         /* ---------- SERVICE AREA ---------- */
         .area-section { background: var(--white); padding: 70px 0; }
         .area-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
-        .area-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-        .area-chip {
-            background: #eef3f0; color: var(--green-800);
-            font-size: 0.84rem; font-weight: 600;
-            padding: 8px 16px; border-radius: 30px; transition: all 0.25s;
+        .area-card {
+            background: var(--bg); border-radius: var(--radius);
+            padding: 32px 28px; border: 1px solid rgba(26,58,43,0.08);
+            display: flex; align-items: flex-start; gap: 18px;
         }
-        .area-chip:hover { background: var(--gold); color: #fff; }
+        .area-card-icon {
+            width: 56px; height: 56px; border-radius: 16px; flex-shrink: 0;
+            background: var(--green-800); color: var(--gold);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.4rem;
+        }
+        .area-card h3 {
+            font-family: 'Playfair Display', serif; color: var(--green-800);
+            font-size: 1.45rem; margin-bottom: 8px;
+        }
+        .area-card p { color: var(--muted); font-size: 0.96rem; line-height: 1.65; margin-bottom: 18px; }
         .area-map {
             border-radius: var(--radius); overflow: hidden;
             box-shadow: var(--shadow-md); border: 1px solid rgba(0,0,0,0.06);
@@ -633,6 +642,7 @@
             .testimonials { padding: 56px 0; }
             .cta-band { padding: 46px 0; }
             .why-card { padding: 24px 20px; }
+            .area-card { flex-direction: column; padding: 26px 22px; }
         }
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -696,8 +706,8 @@
                 <h1>Transform Your Space, <span>Protect Your Health</span></h1>
                 <p itemprop="description">
                     Riteguard Cleaners and Pest Control Services delivers spotless results with eco-friendly
-                    solutions for homes, offices, and commercial spaces across Nairobi. Professional cleaning,
-                    pest control, and fumigation — guaranteed.
+                    solutions for homes, offices, and commercial spaces in Nairobi and surrounding areas.
+                    Professional cleaning, pest control, and fumigation — guaranteed.
                 </p>
                 <div class="btn-group">
                     <a href="https://wa.me/254113503977?text=Hi%20Riteguard%2C%20I%27d%20like%20a%20free%20consultation%20and%20quote." target="_blank" rel="noopener" class="btn btn-whatsapp">
@@ -771,7 +781,7 @@
             <div class="section-title reveal">
                 <span class="section-badge">Why Choose Us</span>
                 <h2>Nairobi's Most <span>Trusted</span> Choice</h2>
-                <p>We've built a reputation for excellence, reliability, and customer satisfaction across Nairobi.</p>
+                <p>We've built a reputation for excellence, reliability, and customer satisfaction across Nairobi and surrounding areas.</p>
             </div>
             <div class="why-grid">
                 <article class="why-card reveal">
@@ -1009,7 +1019,7 @@
                         <div class="testi-avatar" aria-hidden="true">JO</div>
                         <div>
                             <div class="testi-name">James Odhiambo</div>
-                            <div class="testi-role">Office Manager, Westlands</div>
+                            <div class="testi-role">Office Manager, Nairobi</div>
                         </div>
                     </div>
                 </article>
@@ -1020,7 +1030,7 @@
                         <div class="testi-avatar" aria-hidden="true">GW</div>
                         <div>
                             <div class="testi-name">Grace Wanjiku</div>
-                            <div class="testi-role">Business Owner, Karen</div>
+                            <div class="testi-role">Business Owner, Nairobi</div>
                         </div>
                     </div>
                 </article>
@@ -1034,30 +1044,28 @@
             <div class="section-title reveal">
                 <span class="section-badge">Where We Work</span>
                 <h2>Our <span>Service Area</span></h2>
-                <p>We serve Nairobi and surrounding areas. Not sure if we cover your location? Just ask.</p>
+                <p>Proudly serving clients across Nairobi and surrounding areas.</p>
             </div>
             <div class="area-grid">
                 <div class="reveal">
-                    <h3 style="font-family:'Playfair Display',serif;color:var(--green-800);font-size:1.4rem;margin-bottom:10px;">Areas We Cover</h3>
-                    <p style="color:var(--muted);font-size:0.96rem;">If your area isn't listed, contact us — we may still be able to help.</p>
-                    <div class="area-list">
-                        <span class="area-chip">Westlands</span>
-                        <span class="area-chip">Kilimani</span>
-                        <span class="area-chip">Karen</span>
-                        <span class="area-chip">Lavington</span>
-                        <span class="area-chip">Parklands</span>
-                        <span class="area-chip">Eastleigh</span>
-                        <span class="area-chip">Industrial Area</span>
-                        <span class="area-chip">Ngong Road</span>
-                        <span class="area-chip">Thika Road</span>
-                        <span class="area-chip">Mombasa Road</span>
-                        <span class="area-chip">Kiambu</span>
-                        <span class="area-chip">Ruaka</span>
+                    <div class="area-card">
+                        <div class="area-card-icon"><i class="fas fa-map-marked-alt"></i></div>
+                        <div>
+                            <h3>Nairobi &amp; Surrounding Areas</h3>
+                            <p>
+                                We provide professional cleaning, pest control, and fumigation services
+                                across Nairobi and its surrounding areas. Reach out with your location
+                                and we'll confirm availability right away.
+                            </p>
+                            <a href="https://wa.me/254113503977?text=Hi%20Riteguard%2C%20do%20you%20cover%20my%20area%3F" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                                <i class="fab fa-whatsapp"></i> Check Availability
+                            </a>
+                        </div>
                     </div>
                 </div>
                 <div class="area-map reveal">
                     <iframe
-                        title="Riteguard service area — Nairobi"
+                        title="Riteguard service area — Nairobi and surrounding areas"
                         src="https://www.google.com/maps?q=Nairobi,Kenya&output=embed"
                         loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -1123,7 +1131,7 @@
                     <p class="footer-about">
                         Riteguard Cleaners and Pest Control Services provides professional,
                         eco-friendly cleaning, pest control, and fumigation for homes and
-                        businesses across Nairobi.
+                        businesses across Nairobi and surrounding areas.
                     </p>
                 </div>
                 <div class="footer-col">
