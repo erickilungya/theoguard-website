@@ -21,7 +21,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Riteguard Cleaners and Pest Control Services" />
     <meta property="og:title" content="Riteguard Cleaners &amp; Pest Control Services in Nairobi" />
-    <meta property="og:description" content="Professional cleaning and pest control in Nairobi. Eco-friendly products, licensed technicians, same-day response. Call 011 350 3977." />
+    <meta property="og:description" content="Professional cleaning, pest control & fumigation in Nairobi. Eco-friendly products, licensed technicians, same-day response. Call 011 350 3977." />
     <meta property="og:url" content="https://erickilungya.github.io/theoguard-website/" />
     <meta property="og:image" content="https://erickilungya.github.io/theoguard-website/images/logo.jpeg" />
     <meta property="og:locale" content="en_KE" />
@@ -29,10 +29,10 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Riteguard Cleaners &amp; Pest Control Services in Nairobi" />
-    <meta name="twitter:description" content="Professional cleaning and pest control in Nairobi. Call 011 350 3977." />
+    <meta name="twitter:description" content="Professional cleaning, pest control & fumigation in Nairobi. Call 011 350 3977." />
     <meta name="twitter:image" content="https://erickilungya.github.io/theoguard-website/images/logo.jpeg" />
 
-    <!-- Favicon (inline SVG, no file needed) -->
+    <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a3a2b'/%3E%3Cpath d='M32 12l14 6v12c0 9-6 16-14 20-8-4-14-11-14-20V18l14-6z' fill='%23c9a959'/%3E%3Cpath d='M26 32l5 5 8-10' stroke='%231a3a2b' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
 
     <!-- Fonts -->
@@ -49,7 +49,7 @@
       "@id": "https://erickilungya.github.io/theoguard-website/#business",
       "name": "Riteguard Cleaners and Pest Control Services",
       "alternateName": "Riteguard",
-      "description": "Professional cleaning and pest control services in Nairobi, Kenya. Eco-friendly products, licensed technicians, same-day response.",
+      "description": "Professional cleaning, pest control, and fumigation services in Nairobi, Kenya. Eco-friendly products, licensed technicians, same-day response.",
       "url": "https://erickilungya.github.io/theoguard-website/",
       "telephone": "+254113503977",
       "image": "https://erickilungya.github.io/theoguard-website/images/logo.jpeg",
@@ -61,25 +61,18 @@
         "addressRegion": "Nairobi County",
         "addressCountry": "KE"
       },
-      "areaServed": {
-        "@type": "City",
-        "name": "Nairobi"
-      },
+      "areaServed": { "@type": "City", "name": "Nairobi" },
       "openingHoursSpecification": [{
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
         "opens": "08:00",
         "closes": "18:00"
       }],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "500"
-      },
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "500" },
       "sameAs": ["https://wa.me/254113503977"],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Cleaning and Pest Control Services",
+        "name": "Cleaning, Pest Control & Fumigation Services",
         "itemListElement": [
           {"@type":"Offer","itemOffered":{"@type":"Service","name":"Sofa Cleaning"}},
           {"@type":"Offer","itemOffered":{"@type":"Service","name":"General House Cleaning"}},
@@ -88,7 +81,7 @@
           {"@type":"Offer","itemOffered":{"@type":"Service","name":"Scrubbing Brush Refilling"}},
           {"@type":"Offer","itemOffered":{"@type":"Service","name":"General Pest Elimination"}},
           {"@type":"Offer","itemOffered":{"@type":"Service","name":"Rodent Control"}},
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Fogging Services"}},
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Fumigation & Fogging Services"}},
           {"@type":"Offer","itemOffered":{"@type":"Service","name":"Termite Treatment"}},
           {"@type":"Offer","itemOffered":{"@type":"Service","name":"Bird Deterrent"}},
           {"@type":"Offer","itemOffered":{"@type":"Service","name":"Bed Bug Treatment"}},
@@ -133,15 +126,8 @@
         :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 6px; }
 
         /* ---------- TOP BAR ---------- */
-        .topbar {
-            background: var(--green-900);
-            color: rgba(255,255,255,0.85);
-            font-size: 0.82rem;
-            padding: 8px 0;
-        }
-        .topbar .container {
-            display: flex; align-items: center; justify-content: space-between; gap: 16px;
-        }
+        .topbar { background: var(--green-900); color: rgba(255,255,255,0.85); font-size: 0.82rem; padding: 8px 0; }
+        .topbar .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
         .topbar-info { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
         .topbar-info span { display: inline-flex; align-items: center; gap: 7px; }
         .topbar-info i { color: var(--gold); }
@@ -168,27 +154,23 @@
         .btn-outline-light:hover { background: #fff; color: var(--green-900); border-color: #fff; transform: translateY(-3px); }
         .btn-outline { background: transparent; color: var(--green-800); border: 2px solid rgba(26,58,43,0.2); }
         .btn-outline:hover { background: var(--green-800); color: #fff; border-color: var(--green-800); }
+        .btn-sm { padding: 11px 24px; font-size: 0.88rem; }
 
         /* ---------- HEADER ---------- */
         .navbar {
             position: sticky; top: 0; z-index: 1000;
             background: rgba(255,255,255,0.94);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
+            backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
             border-bottom: 1px solid rgba(0,0,0,0.05);
             transition: box-shadow 0.3s ease;
         }
         .navbar.scrolled { box-shadow: 0 6px 30px rgba(0,0,0,0.07); }
-        .navbar .container {
-            display: flex; align-items: center; justify-content: space-between;
-            height: 82px; gap: 20px;
-        }
+        .navbar .container { display: flex; align-items: center; justify-content: space-between; height: 82px; gap: 20px; }
         .logo-wrapper { display: flex; align-items: center; gap: 16px; min-width: 0; }
         .logo { display: flex; align-items: center; gap: 10px; }
         .logo img { height: 62px; width: auto; border-radius: 8px; object-fit: contain; }
         .logo .logo-text {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.35rem; font-weight: 800;
+            font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 800;
             color: var(--green-800); letter-spacing: 0.3px; line-height: 1.05;
         }
         .logo .logo-sub {
@@ -208,26 +190,21 @@
         .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
         .nav-links a:hover, .nav-links a.active { color: var(--green-800); }
         .nav-cta { display: inline-flex; }
-        .hamburger {
-            display: none; flex-direction: column; gap: 5px;
-            cursor: pointer; background: none; border: none; padding: 6px;
-        }
-        .hamburger span {
-            display: block; width: 26px; height: 2.5px;
-            background: var(--ink); border-radius: 4px; transition: all 0.3s;
-        }
+        .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 6px; }
+        .hamburger span { display: block; width: 26px; height: 2.5px; background: var(--ink); border-radius: 4px; transition: all 0.3s; }
         .hamburger.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
         .hamburger.open span:nth-child(2) { opacity: 0; }
         .hamburger.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
 
         /* ---------- PAGE SECTIONS ---------- */
-        .page-section { display: none; padding: 70px 0 80px; flex: 1; }
+        .page-section { display: none; padding: 0 0 80px; flex: 1; }
         .page-section.active { display: block; animation: fadeIn 0.4s ease; }
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .inner-section { padding: 70px 0 0; }
 
         /* ---------- HERO ---------- */
         .hero {
-            position: relative; min-height: 88vh;
+            position: relative; min-height: 86vh;
             display: flex; align-items: center;
             background-color: var(--green-900);
             background-image: url('images/bg-body.jpg');
@@ -236,7 +213,7 @@
         }
         .hero::before {
             content: ''; position: absolute; inset: 0;
-            background: linear-gradient(120deg, rgba(15,43,31,0.94) 0%, rgba(15,43,31,0.72) 45%, rgba(26,58,43,0.55) 100%);
+            background: linear-gradient(120deg, rgba(15,43,31,0.94) 0%, rgba(15,43,31,0.74) 48%, rgba(26,58,43,0.56) 100%);
             z-index: 1;
         }
         .hero::after {
@@ -244,7 +221,7 @@
             background: radial-gradient(circle at 80% 20%, rgba(201,169,89,0.18), transparent 55%);
             pointer-events: none;
         }
-        .hero .container { position: relative; z-index: 2; color: #fff; max-width: 820px; margin-left: 0; }
+        .hero .container { position: relative; z-index: 2; color: #fff; max-width: 840px; margin-left: 0; }
         .hero-badge {
             display: inline-flex; align-items: center; gap: 8px;
             background: rgba(201,169,89,0.16); border: 1px solid rgba(201,169,89,0.35);
@@ -262,38 +239,22 @@
         .hero h1 span { color: var(--gold); }
         .hero p {
             font-size: clamp(1.02rem, 1.6vw, 1.22rem);
-            opacity: 0.92; max-width: 620px; margin-bottom: 34px; line-height: 1.75;
+            opacity: 0.92; max-width: 640px; margin-bottom: 34px; line-height: 1.75;
         }
         .hero .btn-group { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 44px; }
         .hero-trust {
             display: flex; flex-wrap: wrap; gap: 26px;
             padding-top: 26px; border-top: 1px solid rgba(255,255,255,0.14);
         }
-        .hero-trust-item { display: flex; align-items: center; gap: 10px; font-size: 0.86rem; opacity: 0.9; }
+        .hero-trust-item { display: flex; align-items: center; gap: 10px; font-size: 0.86rem; opacity: 0.92; }
         .hero-trust-item i { color: var(--gold); font-size: 1rem; }
-
-        /* ---------- TRUST STRIP ---------- */
-        .trust-strip {
-            background: var(--white);
-            border-bottom: 1px solid rgba(0,0,0,0.05);
-            padding: 18px 0;
-        }
-        .trust-strip .container {
-            display: flex; flex-wrap: wrap; align-items: center; justify-content: space-around;
-            gap: 18px; text-align: center;
-        }
-        .trust-item {
-            display: flex; align-items: center; gap: 10px;
-            font-size: 0.86rem; font-weight: 600; color: var(--green-800);
-        }
-        .trust-item i { color: var(--gold); font-size: 1.1rem; }
 
         /* ---------- STATS ---------- */
         .stats-bar {
             display: grid; grid-template-columns: repeat(4, 1fr);
             gap: 24px; background: var(--white);
             border-radius: var(--radius); padding: 38px 30px;
-            margin-top: -56px; margin-bottom: 70px;
+            margin: -52px auto 70px;
             box-shadow: var(--shadow-lg);
             border: 1px solid rgba(0,0,0,0.04);
             position: relative; z-index: 3;
@@ -305,16 +266,12 @@
         }
         .stat-item .number {
             font-size: clamp(1.9rem, 3vw, 2.6rem); font-weight: 800;
-            color: var(--green-800); font-family: 'Playfair Display', serif;
-            line-height: 1;
+            color: var(--green-800); font-family: 'Playfair Display', serif; line-height: 1;
         }
-        .stat-item .label {
-            font-size: 0.82rem; color: var(--muted); margin-top: 8px;
-            font-weight: 500; letter-spacing: 0.3px;
-        }
+        .stat-item .label { font-size: 0.82rem; color: var(--muted); margin-top: 8px; font-weight: 500; letter-spacing: 0.3px; }
 
         /* ---------- SECTION HEADERS ---------- */
-        .section-title { text-align: center; max-width: 660px; margin: 0 auto 52px; }
+        .section-title { text-align: center; max-width: 680px; margin: 0 auto 52px; }
         .section-badge {
             display: inline-block; background: rgba(201,169,89,0.12);
             color: var(--gold-dark); font-weight: 700; font-size: 0.76rem;
@@ -329,41 +286,70 @@
         .section-title h2 span { color: var(--gold); }
         .section-title p { color: var(--muted); font-size: 1.06rem; margin-top: 12px; }
 
-        /* ---------- ABOUT / VALUES ---------- */
-        .about-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 26px;
+        /* ---------- 3-PILLAR SERVICES OVERVIEW (About page) ---------- */
+        .pillars-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px;
         }
-        .about-card {
-            background: var(--white); padding: 36px 28px; border-radius: var(--radius);
-            text-align: center; border: 1px solid rgba(26,58,43,0.06);
+        .pillar-card {
+            background: var(--white); border-radius: var(--radius);
+            padding: 38px 30px 32px; border: 1px solid rgba(26,58,43,0.06);
             box-shadow: var(--shadow-sm); transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
-            position: relative; overflow: hidden;
+            display: flex; flex-direction: column; position: relative; overflow: hidden;
         }
-        .about-card::before {
-            content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px;
+        .pillar-card::before {
+            content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px;
             background: linear-gradient(90deg, var(--gold), var(--green-800));
             opacity: 0; transition: opacity 0.3s;
         }
-        .about-card:hover::before { opacity: 1; }
-        .about-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-md); border-color: rgba(201,169,89,0.2); }
-        .about-card .icon-wrap {
-            width: 76px; height: 76px; margin: 0 auto 18px;
+        .pillar-card:hover::before { opacity: 1; }
+        .pillar-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-md); border-color: rgba(201,169,89,0.25); }
+        .pillar-icon {
+            width: 68px; height: 68px; border-radius: 18px;
             background: linear-gradient(135deg, #eef3f0, #e2ece7);
-            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            display: flex; align-items: center; justify-content: center;
+            margin-bottom: 22px; transition: all 0.3s;
+        }
+        .pillar-icon i { font-size: 1.7rem; color: var(--green-800); transition: all 0.3s; }
+        .pillar-card:hover .pillar-icon { background: linear-gradient(135deg, var(--gold), var(--gold-dark)); }
+        .pillar-card:hover .pillar-icon i { color: #fff; }
+        .pillar-card h3 {
+            font-size: 1.3rem; font-weight: 800; color: var(--green-800);
+            font-family: 'Playfair Display', serif; margin-bottom: 10px;
+        }
+        .pillar-card p { color: var(--muted); font-size: 0.94rem; line-height: 1.65; margin-bottom: 24px; flex: 1; }
+        .pillar-link {
+            display: inline-flex; align-items: center; gap: 8px;
+            font-weight: 700; font-size: 0.9rem; color: var(--green-800);
+            transition: gap 0.25s, color 0.2s;
+        }
+        .pillar-link i { color: var(--gold); font-size: 0.85rem; transition: transform 0.25s; }
+        .pillar-link:hover { color: var(--gold-dark); gap: 12px; }
+        .pillar-link:hover i { transform: translateX(2px); }
+
+        /* ---------- WHY CHOOSE US (6 cards) ---------- */
+        .why-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+        }
+        .why-card {
+            background: var(--white); padding: 30px 26px; border-radius: var(--radius);
+            border: 1px solid rgba(26,58,43,0.06);
+            box-shadow: var(--shadow-sm); transition: all 0.35s;
+            display: flex; align-items: flex-start; gap: 16px;
+        }
+        .why-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: rgba(201,169,89,0.25); }
+        .why-icon {
+            width: 48px; height: 48px; border-radius: 14px; flex-shrink: 0;
+            background: #eef3f0; display: flex; align-items: center; justify-content: center;
             transition: all 0.3s;
         }
-        .about-card .icon-wrap i { font-size: 1.9rem; color: var(--green-800); transition: all 0.3s; }
-        .about-card:hover .icon-wrap { background: linear-gradient(135deg, var(--gold), var(--gold-dark)); }
-        .about-card:hover .icon-wrap i { color: #fff; transform: scale(1.08); }
-        .about-card h3 { font-size: 1.16rem; font-weight: 700; margin-bottom: 8px; color: var(--green-800); }
-        .about-card p { color: var(--muted); font-size: 0.93rem; line-height: 1.6; }
+        .why-icon i { font-size: 1.2rem; color: var(--green-800); transition: all 0.3s; }
+        .why-card:hover .why-icon { background: var(--gold); }
+        .why-card:hover .why-icon i { color: #fff; }
+        .why-card h4 { font-size: 1.02rem; font-weight: 700; color: var(--green-800); margin-bottom: 5px; }
+        .why-card p { color: var(--muted); font-size: 0.88rem; line-height: 1.55; }
 
         /* ---------- HOW IT WORKS ---------- */
-        .steps {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 30px;
-        }
+        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; }
         .step {
             position: relative; background: var(--white); padding: 38px 28px 30px;
             border-radius: var(--radius); border: 1px solid rgba(26,58,43,0.06);
@@ -380,7 +366,7 @@
         .step h4 { font-size: 1.08rem; font-weight: 700; color: var(--green-800); margin-bottom: 8px; }
         .step p { color: var(--muted); font-size: 0.92rem; line-height: 1.6; }
 
-        /* ---------- SERVICES ---------- */
+        /* ---------- SERVICES PAGE ---------- */
         .services-group { margin-bottom: 56px; }
         .services-group:last-child { margin-bottom: 0; }
         .services-group h3 {
@@ -393,50 +379,24 @@
             color: var(--gold); font-size: 1.4rem;
             background: rgba(201,169,89,0.12); padding: 10px; border-radius: 50%;
         }
-        .services-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 24px;
-        }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
         .service-card {
             background: var(--white); padding: 34px 24px 30px; border-radius: var(--radius);
             text-align: center; transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
             border: 1px solid rgba(0,0,0,0.04); box-shadow: var(--shadow-sm);
             position: relative; overflow: hidden;
         }
-        .service-card:hover {
-            transform: translateY(-8px);
-            border-color: rgba(201,169,89,0.35);
-            box-shadow: var(--shadow-md);
-        }
+        .service-card:hover { transform: translateY(-8px); border-color: rgba(201,169,89,0.35); box-shadow: var(--shadow-md); }
         .service-card .icon-wrap {
             width: 68px; height: 68px; margin: 0 auto 16px;
             background: #f0f5f2; border-radius: 18px;
-            display: flex; align-items: center; justify-content: center;
-            transition: all 0.3s;
+            display: flex; align-items: center; justify-content: center; transition: all 0.3s;
         }
         .service-card .icon-wrap i { font-size: 1.7rem; color: var(--green-800); transition: all 0.3s; }
         .service-card:hover .icon-wrap { background: var(--gold); transform: rotate(-6deg) scale(1.05); }
         .service-card:hover .icon-wrap i { color: #fff; }
         .service-card h4 { font-size: 1.04rem; font-weight: 700; color: var(--green-800); margin-bottom: 6px; }
         .service-card p { font-size: 0.88rem; color: var(--muted); line-height: 1.55; }
-
-        /* ---------- SERVICE AREA ---------- */
-        .area-section { background: var(--white); padding: 70px 0; }
-        .area-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
-        .area-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-        .area-chip {
-            background: #eef3f0; color: var(--green-800);
-            font-size: 0.84rem; font-weight: 600;
-            padding: 8px 16px; border-radius: 30px;
-            transition: all 0.25s;
-        }
-        .area-chip:hover { background: var(--gold); color: #fff; }
-        .area-map {
-            border-radius: var(--radius); overflow: hidden;
-            box-shadow: var(--shadow-md); border: 1px solid rgba(0,0,0,0.06);
-            aspect-ratio: 4 / 3;
-        }
-        .area-map iframe { width: 100%; height: 100%; border: 0; display: block; }
 
         /* ---------- TESTIMONIALS ---------- */
         .testimonials {
@@ -449,39 +409,51 @@
         }
         .testimonials .container { position: relative; z-index: 1; }
         .testimonials .section-title h2, .testimonials .section-title p { color: #fff; }
-        .testimonials .section-title p { opacity: 0.75; }
+        .testimonials .section-title p { opacity: 0.78; }
         .testimonials .section-badge { background: rgba(201,169,89,0.18); color: var(--gold); }
-        .testi-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 24px;
-        }
+        .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
         .testi-card {
-            background: rgba(255,255,255,0.06);
-            border: 1px solid rgba(255,255,255,0.12);
-            backdrop-filter: blur(8px);
-            border-radius: var(--radius); padding: 30px 26px;
-            color: #fff; transition: all 0.35s;
+            background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+            backdrop-filter: blur(8px); border-radius: var(--radius);
+            padding: 30px 26px; color: #fff; transition: all 0.35s;
+            display: flex; flex-direction: column;
         }
         .testi-card:hover { background: rgba(255,255,255,0.1); transform: translateY(-5px); }
         .testi-stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 14px; letter-spacing: 2px; }
-        .testi-card p { font-size: 0.95rem; line-height: 1.7; opacity: 0.92; margin-bottom: 20px; font-style: italic; }
+        .testi-card p { font-size: 0.95rem; line-height: 1.75; opacity: 0.93; margin-bottom: 24px; font-style: italic; flex: 1; }
         .testi-author { display: flex; align-items: center; gap: 12px; }
         .testi-avatar {
-            width: 44px; height: 44px; border-radius: 50%;
+            width: 46px; height: 46px; border-radius: 50%;
             background: var(--gold); color: var(--green-900);
             display: flex; align-items: center; justify-content: center;
-            font-weight: 800; font-size: 1rem;
+            font-weight: 800; font-size: 1.05rem; flex-shrink: 0;
         }
-        .testi-name { font-weight: 600; font-size: 0.92rem; }
-        .testi-loc { font-size: 0.78rem; opacity: 0.65; }
+        .testi-name { font-weight: 700; font-size: 0.94rem; }
+        .testi-role { font-size: 0.8rem; opacity: 0.68; margin-top: 1px; }
+
+        /* ---------- SERVICE AREA ---------- */
+        .area-section { background: var(--white); padding: 70px 0; }
+        .area-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+        .area-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        .area-chip {
+            background: #eef3f0; color: var(--green-800);
+            font-size: 0.84rem; font-weight: 600;
+            padding: 8px 16px; border-radius: 30px; transition: all 0.25s;
+        }
+        .area-chip:hover { background: var(--gold); color: #fff; }
+        .area-map {
+            border-radius: var(--radius); overflow: hidden;
+            box-shadow: var(--shadow-md); border: 1px solid rgba(0,0,0,0.06);
+            aspect-ratio: 4 / 3;
+        }
+        .area-map iframe { width: 100%; height: 100%; border: 0; display: block; }
 
         /* ---------- FAQ ---------- */
         .faq-list { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
         .faq-item {
             background: var(--white); border-radius: 16px;
             border: 1px solid rgba(26,58,43,0.07);
-            box-shadow: var(--shadow-sm); overflow: hidden;
-            transition: box-shadow 0.3s;
+            box-shadow: var(--shadow-sm); overflow: hidden; transition: box-shadow 0.3s;
         }
         .faq-item:hover { box-shadow: var(--shadow-md); }
         .faq-q {
@@ -521,16 +493,10 @@
             background: var(--white); padding: 44px; border-radius: 28px;
             box-shadow: var(--shadow-md); border: 1px solid rgba(0,0,0,0.04);
         }
-        .contact-info h2 {
-            font-size: 2rem; font-weight: 800; color: var(--green-800);
-            margin-bottom: 8px; font-family: 'Playfair Display', serif;
-        }
+        .contact-info h2 { font-size: 2rem; font-weight: 800; color: var(--green-800); margin-bottom: 8px; font-family: 'Playfair Display', serif; }
         .contact-info h2 span { color: var(--gold); }
         .contact-info > p { color: var(--muted); margin-bottom: 28px; font-size: 1rem; }
-        .contact-detail {
-            display: flex; align-items: center; gap: 14px;
-            margin-bottom: 18px; font-size: 0.98rem;
-        }
+        .contact-detail { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; font-size: 0.98rem; }
         .contact-detail .ci-icon {
             width: 46px; height: 46px; background: #eef3f0; border-radius: 50%;
             display: flex; align-items: center; justify-content: center;
@@ -547,8 +513,7 @@
         .contact-form input, .contact-form textarea {
             width: 100%; padding: 14px 18px; border: 1px solid #dce3da;
             border-radius: 12px; font-size: 0.96rem; margin-bottom: 14px;
-            font-family: inherit; background: #fff;
-            transition: border 0.2s, box-shadow 0.2s;
+            font-family: inherit; background: #fff; transition: border 0.2s, box-shadow 0.2s;
         }
         .contact-form input:focus, .contact-form textarea:focus {
             outline: none; border-color: var(--gold);
@@ -560,10 +525,7 @@
         .contact-form .response-time i { color: var(--gold); margin-right: 6px; }
 
         /* ---------- FOOTER ---------- */
-        .footer {
-            background: #0b1a13; color: rgba(255,255,255,0.68);
-            padding: 60px 0 30px; margin-top: auto;
-        }
+        .footer { background: #0b1a13; color: rgba(255,255,255,0.68); padding: 60px 0 30px; margin-top: auto; }
         .footer-grid {
             display: grid; grid-template-columns: 1.5fr 1fr 1.2fr;
             gap: 44px; padding-bottom: 40px;
@@ -589,8 +551,7 @@
         .footer-contact-line i { color: var(--gold); margin-top: 3px; }
         .footer-bottom {
             display: flex; align-items: center; justify-content: space-between;
-            flex-wrap: wrap; gap: 12px; padding-top: 24px;
-            font-size: 0.8rem; opacity: 0.6;
+            flex-wrap: wrap; gap: 12px; padding-top: 24px; font-size: 0.8rem; opacity: 0.6;
         }
         .footer-tagline span { color: var(--gold); }
 
@@ -600,8 +561,7 @@
             display: flex; flex-direction: column; gap: 12px; align-items: flex-end;
         }
         .fab {
-            width: 54px; height: 54px; border-radius: 50%;
-            border: none; cursor: pointer;
+            width: 54px; height: 54px; border-radius: 50%; border: none; cursor: pointer;
             display: flex; align-items: center; justify-content: center;
             box-shadow: var(--shadow-md); transition: all 0.3s;
             font-size: 1.25rem; color: #fff;
@@ -609,19 +569,14 @@
         .fab:hover { transform: translateY(-4px) scale(1.05); }
         .fab-wa { background: #25d366; }
         .fab-wa:hover { background: #1da85c; }
-        .fab-top {
-            background: var(--green-800); font-size: 1rem;
-            opacity: 0; visibility: hidden;
-        }
+        .fab-top { background: var(--green-800); font-size: 1rem; opacity: 0; visibility: hidden; }
         .fab-top.show { opacity: 1; visibility: visible; }
         .fab-top:hover { background: var(--gold); color: var(--green-900); }
 
         /* ---------- MOBILE CALL BAR ---------- */
         .mobile-bar {
-            display: none;
-            position: fixed; bottom: 0; left: 0; right: 0; z-index: 940;
-            background: var(--white);
-            border-top: 1px solid rgba(0,0,0,0.08);
+            display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 940;
+            background: var(--white); border-top: 1px solid rgba(0,0,0,0.08);
             box-shadow: 0 -8px 24px rgba(0,0,0,0.08);
             padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
             gap: 10px;
@@ -645,6 +600,8 @@
             .stats-bar { grid-template-columns: 1fr 1fr; gap: 20px; }
             .stat-item:nth-child(2)::after { display: none; }
             .area-grid { grid-template-columns: 1fr; }
+            .pillars-grid { grid-template-columns: 1fr; }
+            .why-grid { grid-template-columns: 1fr 1fr; }
         }
         @media (max-width: 820px) {
             .nav-links {
@@ -667,15 +624,15 @@
             .mobile-bar { display: flex; }
             body { padding-bottom: 70px; }
             .float-btns { bottom: 84px; }
+            .why-grid { grid-template-columns: 1fr; }
         }
         @media (max-width: 560px) {
             .stats-bar { grid-template-columns: 1fr 1fr; padding: 26px 18px; }
             .stat-item::after { display: none; }
-            .page-section { padding: 50px 0 60px; }
+            .inner-section { padding: 50px 0 0; }
             .testimonials { padding: 56px 0; }
             .cta-band { padding: 46px 0; }
-            .trust-strip .container { gap: 12px; }
-            .trust-item { font-size: 0.78rem; }
+            .why-card { padding: 24px 20px; }
         }
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -732,17 +689,18 @@
     <section class="page-section active" id="page-about" itemscope itemtype="https://schema.org/LocalBusiness">
         <meta itemprop="name" content="Riteguard Cleaners and Pest Control Services" />
         <meta itemprop="telephone" content="+254113503977" />
+
         <div class="hero">
             <div class="container">
-                <div class="hero-badge"><i class="fas fa-shield-alt"></i> Trusted Since 2020</div>
-                <h1>Professional Cleaning &amp; <span>Pest Control</span> You Can Trust</h1>
+                <div class="hero-badge"><i class="fas fa-shield-alt"></i> Nairobi's Trusted Cleaning &amp; Pest Control</div>
+                <h1>Transform Your Space, <span>Protect Your Health</span></h1>
                 <p itemprop="description">
-                    Riteguard Cleaners and Pest Control Services delivers reliable, eco-friendly
-                    cleaning and pest management for homes, offices, and commercial spaces in Nairobi.
-                    Guaranteed results, every time.
+                    Riteguard Cleaners and Pest Control Services delivers spotless results with eco-friendly
+                    solutions for homes, offices, and commercial spaces across Nairobi. Professional cleaning,
+                    pest control, and fumigation — guaranteed.
                 </p>
                 <div class="btn-group">
-                    <a href="https://wa.me/254113503977?text=Hi%20Riteguard%2C%20I%27d%20like%20a%20free%20quote%20for%20your%20services." target="_blank" rel="noopener" class="btn btn-whatsapp">
+                    <a href="https://wa.me/254113503977?text=Hi%20Riteguard%2C%20I%27d%20like%20a%20free%20consultation%20and%20quote." target="_blank" rel="noopener" class="btn btn-whatsapp">
                         <i class="fab fa-whatsapp"></i> Get a Free Quote
                     </a>
                     <a href="#" class="btn btn-outline-light" onclick="showPage('services'); return false;">
@@ -753,17 +711,8 @@
                     <div class="hero-trust-item"><i class="fas fa-certificate"></i> Licensed &amp; Insured</div>
                     <div class="hero-trust-item"><i class="fas fa-leaf"></i> Eco-Friendly Products</div>
                     <div class="hero-trust-item"><i class="fas fa-bolt"></i> Same-Day Response</div>
-                    <div class="hero-trust-item"><i class="fas fa-medal"></i> 100% Satisfaction Guarantee</div>
+                    <div class="hero-trust-item"><i class="fas fa-medal"></i> Satisfaction Guaranteed</div>
                 </div>
-            </div>
-        </div>
-
-        <div class="trust-strip">
-            <div class="container">
-                <div class="trust-item"><i class="fas fa-certificate"></i> Licensed &amp; Insured</div>
-                <div class="trust-item"><i class="fas fa-leaf"></i> Eco-Friendly</div>
-                <div class="trust-item"><i class="fas fa-bolt"></i> Same-Day Response</div>
-                <div class="trust-item"><i class="fas fa-medal"></i> Guaranteed Results</div>
             </div>
         </div>
 
@@ -771,15 +720,15 @@
             <div class="stats-bar reveal" id="statsBar">
                 <div class="stat-item">
                     <div class="number" data-count="500" data-suffix="+">0</div>
-                    <div class="label">Happy Clients</div>
-                </div>
-                <div class="stat-item">
-                    <div class="number" data-count="100" data-suffix="%">0</div>
-                    <div class="label">Satisfaction Rate</div>
+                    <div class="label">Clients Served</div>
                 </div>
                 <div class="stat-item">
                     <div class="number" data-count="4.9" data-decimals="1">0</div>
                     <div class="label">Average Rating</div>
+                </div>
+                <div class="stat-item">
+                    <div class="number" data-count="100" data-suffix="%">0</div>
+                    <div class="label">Satisfaction Guaranteed</div>
                 </div>
                 <div class="stat-item">
                     <div class="number" data-count="24" data-suffix="/7">0</div>
@@ -788,37 +737,90 @@
             </div>
         </div>
 
+        <!-- 3-PILLAR SERVICES OVERVIEW -->
         <div class="container">
             <div class="section-title reveal">
-                <span class="section-badge">Why Choose Us</span>
-                <h2>Our <span>Values</span></h2>
-                <p>We combine expertise with care to deliver the best service possible.</p>
+                <span class="section-badge">What We Offer</span>
+                <h2>Complete <span>Property Care</span> Solutions</h2>
+                <p>From deep cleaning to pest control and fumigation, we provide end-to-end solutions to keep your environment clean, safe, and healthy.</p>
             </div>
-            <div class="about-grid">
-                <article class="about-card reveal">
-                    <div class="icon-wrap"><i class="fas fa-leaf"></i></div>
-                    <h3>Eco-Friendly</h3>
-                    <p>We use safe, biodegradable products that protect your family and the planet.</p>
+            <div class="pillars-grid">
+                <article class="pillar-card reveal">
+                    <div class="pillar-icon"><i class="fas fa-broom"></i></div>
+                    <h3>Cleaning Services</h3>
+                    <p>Comprehensive cleaning for homes, offices, and commercial spaces — sofa cleaning, carpet cleaning, general house cleaning, and post-construction cleanup.</p>
+                    <a href="#" class="pillar-link" onclick="showPage('services'); return false;">View All Services <i class="fas fa-arrow-right"></i></a>
                 </article>
-                <article class="about-card reveal">
-                    <div class="icon-wrap"><i class="fas fa-clock"></i></div>
-                    <h3>Fast Response</h3>
-                    <p>We arrive promptly and work efficiently to minimise disruption to your day.</p>
+                <article class="pillar-card reveal">
+                    <div class="pillar-icon"><i class="fas fa-bug"></i></div>
+                    <h3>Pest Control</h3>
+                    <p>Effective pest elimination using safe, eco-friendly methods. We handle rodents, termites, bed bugs, mosquitoes, birds, and all common household pests.</p>
+                    <a href="#" class="pillar-link" onclick="showPage('services'); return false;">View All Services <i class="fas fa-arrow-right"></i></a>
                 </article>
-                <article class="about-card reveal">
-                    <div class="icon-wrap"><i class="fas fa-users"></i></div>
-                    <h3>Professional Team</h3>
-                    <p>Our experienced technicians are trained, insured, and background-checked.</p>
-                </article>
-                <article class="about-card reveal">
-                    <div class="icon-wrap"><i class="fas fa-medal"></i></div>
-                    <h3>Guaranteed Results</h3>
-                    <p>We stand behind our work with a satisfaction guarantee on every job.</p>
+                <article class="pillar-card reveal">
+                    <div class="pillar-icon"><i class="fas fa-wind"></i></div>
+                    <h3>Fumigation Services</h3>
+                    <p>Professional fumigation and fogging for complete pest elimination. Safe, thorough treatment for homes, offices, and commercial properties.</p>
+                    <a href="#" class="pillar-link" onclick="showPage('services'); return false;">View All Services <i class="fas fa-arrow-right"></i></a>
                 </article>
             </div>
         </div>
 
-        <div class="container" style="margin-top: 80px;">
+        <!-- WHY CHOOSE US (6 cards) -->
+        <div class="container inner-section">
+            <div class="section-title reveal">
+                <span class="section-badge">Why Choose Us</span>
+                <h2>Nairobi's Most <span>Trusted</span> Choice</h2>
+                <p>We've built a reputation for excellence, reliability, and customer satisfaction across Nairobi.</p>
+            </div>
+            <div class="why-grid">
+                <article class="why-card reveal">
+                    <div class="why-icon"><i class="fas fa-certificate"></i></div>
+                    <div>
+                        <h4>Licensed &amp; Insured</h4>
+                        <p>Fully licensed and insured professionals for your complete peace of mind.</p>
+                    </div>
+                </article>
+                <article class="why-card reveal">
+                    <div class="why-icon"><i class="fas fa-user-graduate"></i></div>
+                    <div>
+                        <h4>Trained Experts</h4>
+                        <p>Our team undergoes rigorous training in the latest cleaning and pest control techniques.</p>
+                    </div>
+                </article>
+                <article class="why-card reveal">
+                    <div class="why-icon"><i class="fas fa-clock"></i></div>
+                    <div>
+                        <h4>24/7 Availability</h4>
+                        <p>Emergency services available around the clock for urgent cleaning and pest issues.</p>
+                    </div>
+                </article>
+                <article class="why-card reveal">
+                    <div class="why-icon"><i class="fas fa-leaf"></i></div>
+                    <div>
+                        <h4>Eco-Friendly Products</h4>
+                        <p>We use environmentally safe products that are effective yet gentle on your space.</p>
+                    </div>
+                </article>
+                <article class="why-card reveal">
+                    <div class="why-icon"><i class="fas fa-medal"></i></div>
+                    <div>
+                        <h4>Quality Guaranteed</h4>
+                        <p>We stand behind our work with satisfaction guarantees on all our services.</p>
+                    </div>
+                </article>
+                <article class="why-card reveal">
+                    <div class="why-icon"><i class="fas fa-headset"></i></div>
+                    <div>
+                        <h4>Dedicated Support</h4>
+                        <p>Responsive customer service team ready to address all your concerns.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- HOW IT WORKS -->
+        <div class="container inner-section">
             <div class="section-title reveal">
                 <span class="section-badge">Simple Process</span>
                 <h2>How It <span>Works</span></h2>
@@ -846,7 +848,7 @@
 
     <!-- ===== SERVICES PAGE ===== -->
     <section class="page-section" id="page-services">
-        <div class="container">
+        <div class="container inner-section">
             <div class="section-title">
                 <span class="section-badge"><i class="fas fa-concierge-bell"></i> What We Offer</span>
                 <h2>Our <span>Services</span></h2>
@@ -885,7 +887,7 @@
             </div>
 
             <div class="services-group">
-                <h3><i class="fas fa-skull-crossbones"></i> Pest Control Services</h3>
+                <h3><i class="fas fa-skull-crossbones"></i> Pest Control &amp; Fumigation</h3>
                 <div class="services-grid">
                     <article class="service-card reveal">
                         <div class="icon-wrap"><i class="fas fa-bug"></i></div>
@@ -899,8 +901,8 @@
                     </article>
                     <article class="service-card reveal">
                         <div class="icon-wrap"><i class="fas fa-wind"></i></div>
-                        <h4>Fogging Services</h4>
-                        <p>Disinfection and mosquito fogging for large areas.</p>
+                        <h4>Fumigation &amp; Fogging</h4>
+                        <p>Professional fumigation and disinfection for homes, offices, and large areas.</p>
                     </article>
                     <article class="service-card reveal">
                         <div class="icon-wrap"><i class="fas fa-tree"></i></div>
@@ -929,7 +931,7 @@
 
     <!-- ===== CONTACT PAGE ===== -->
     <section class="page-section" id="page-contact">
-        <div class="container">
+        <div class="container inner-section">
             <div class="section-title">
                 <span class="section-badge"><i class="fas fa-phone-alt"></i> Get in Touch</span>
                 <h2>Contact <span>Us</span></h2>
@@ -984,41 +986,41 @@
     <section class="testimonials" id="testimonialsSection">
         <div class="container">
             <div class="section-title reveal">
-                <span class="section-badge">Client Reviews</span>
+                <span class="section-badge">Testimonials</span>
                 <h2>What Our <span>Clients Say</span></h2>
-                <p>Real feedback from the people we've served.</p>
+                <p>Don't just take our word for it — here's what our satisfied customers say about our services.</p>
             </div>
             <div class="testi-grid">
                 <article class="testi-card reveal">
                     <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <p>"Riteguard transformed my apartment. The team was punctual, professional, and the results were beyond my expectations. Highly recommended!"</p>
+                    <p>"Riteguard transformed our home! The carpet and sofa cleaning were exceptional. The team was professional, punctual, and the results exceeded our expectations."</p>
                     <div class="testi-author">
-                        <div class="testi-avatar" aria-hidden="true">JM</div>
+                        <div class="testi-avatar" aria-hidden="true">SK</div>
                         <div>
-                            <div class="testi-name">Jane M.</div>
-                            <div class="testi-loc">Westlands, Nairobi</div>
+                            <div class="testi-name">Sarah Kamau</div>
+                            <div class="testi-role">Homeowner, Nairobi</div>
                         </div>
                     </div>
                 </article>
                 <article class="testi-card reveal">
                     <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <p>"We had a serious rodent problem at our office. Riteguard handled it quickly and discreetly. Haven't seen a single pest since."</p>
+                    <p>"We've been using their commercial cleaning services for our offices. The consistency and attention to detail are remarkable. Highly recommend for any business."</p>
                     <div class="testi-author">
-                        <div class="testi-avatar" aria-hidden="true">DK</div>
+                        <div class="testi-avatar" aria-hidden="true">JO</div>
                         <div>
-                            <div class="testi-name">David K.</div>
-                            <div class="testi-loc">Industrial Area</div>
+                            <div class="testi-name">James Odhiambo</div>
+                            <div class="testi-role">Office Manager, Westlands</div>
                         </div>
                     </div>
                 </article>
                 <article class="testi-card reveal">
                     <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <p>"Excellent service from start to finish. They explained everything clearly and used products that were safe for my kids and pets. Will definitely use again."</p>
+                    <p>"Their pest control team solved our pest problem completely. Fast response, effective treatment, and great follow-up service. True professionals!"</p>
                     <div class="testi-author">
-                        <div class="testi-avatar" aria-hidden="true">AW</div>
+                        <div class="testi-avatar" aria-hidden="true">GW</div>
                         <div>
-                            <div class="testi-name">Alice W.</div>
-                            <div class="testi-loc">Kilimani</div>
+                            <div class="testi-name">Grace Wanjiku</div>
+                            <div class="testi-role">Business Owner, Karen</div>
                         </div>
                     </div>
                 </article>
@@ -1065,8 +1067,8 @@
     </section>
 
     <!-- ===== FAQ ===== -->
-    <section class="page-section" id="faqSection" style="padding-top: 70px;">
-        <div class="container">
+    <section class="page-section" id="faqSection">
+        <div class="container inner-section">
             <div class="section-title reveal">
                 <span class="section-badge">Questions</span>
                 <h2>Frequently Asked <span>Questions</span></h2>
@@ -1096,8 +1098,8 @@
     <!-- ===== CTA BAND ===== -->
     <section class="cta-band">
         <div class="container">
-            <h2>Ready for a Cleaner, Safer Space?</h2>
-            <p>Get a free, no-obligation quote today.</p>
+            <h2>Ready for a Cleaner, Healthier Environment?</h2>
+            <p>Get in touch today for a free consultation and quote. Our team is ready to help.</p>
             <div class="btn-group">
                 <a href="tel:0113503977" class="btn btn-primary">
                     <i class="fas fa-phone-alt"></i> Call 011 350 3977
@@ -1120,8 +1122,8 @@
                     </div>
                     <p class="footer-about">
                         Riteguard Cleaners and Pest Control Services provides professional,
-                        eco-friendly cleaning and pest management for homes and businesses
-                        across Nairobi.
+                        eco-friendly cleaning, pest control, and fumigation for homes and
+                        businesses across Nairobi.
                     </p>
                 </div>
                 <div class="footer-col">
